@@ -26,7 +26,8 @@ Ne pas présenter Quentin comme développeur IA ou expert ML.
 ## Projets à valoriser
 1. Job Hunter : workflow n8n de collecte multi-sources, normalisation, déduplication, préfiltrage JavaScript, analyse/scoring Gemini, centralisation Notion et notifications Slack.
 2. Skills ChatGPT : assistants spécialisés et méthodes réutilisables, sans prétendre avoir entraîné ou développé les modèles.
-3. Intégrations MCP : serveur Slack personnalisé déployé sur Cloudflare Workers et connexions entre n8n et ChatGPT.
+3. Intégrations MCP : serveur Slack personnalisé (ChatL2B) déployé sur Cloudflare Workers ; connexion de ChatGPT à une instance n8n locale par tunnel sécurisé, avec OAuth et accès en lecture seule aux workflows.
+4. Benchmark de logements touristiques : workflow n8n manuel qui lit des liens et des dates dans Google Sheets, collecte les pages et consolide les résultats dans Google Sheets. Le nom de la plateforme source n’est pas affiché dans le portfolio.
 
 Le projet d'automatisation documentaire TVA SARL Les Tamaris est abandonné et ne doit pas apparaître dans le portfolio.
 
