@@ -1,6 +1,19 @@
 # Changelog
 
+## V0.5 (préparation)
+- Boutons « Explorer le projet » rendus plus visibles avec un encadré, un fond chaud et des états clavier/survol.
+- Flèches du schéma benchmark corrigées pour relier explicitement le déclenchement aux deux branches de lecture.
+- Flèches du schéma Job Hunter ajoutées entre l’analyse IA et les deux sorties ; bloc Notification numéroté 06.
+- Comptage des sources Job Hunter remplacé par « multi-sources », car les exports disponibles ne concordent pas sur le nombre à afficher.
+- Benchmark décrit comme conçu pour cette collecte : l’export fourni est manuel et inactif.
+- Audit statique des contenus, ancres, ressources locales, accessibilité de base et règles responsive effectué.
+
 ## V0.4 (préparation)
+- Schéma SVG public simplifié du pipeline Job Hunter intégré à la fiche projet, sans détails opérationnels ni données personnelles.
+- Schéma Job Hunter agrandi et complété avec les types de sources, la clé composite de déduplication et le préfiltrage JavaScript orienté réduction des coûts IA.
+- Schéma fonctionnel du benchmark de logements ajouté à partir de l’export n8n, avec libellés de sources génériques.
+- Fiche Skills ChatGPT précisée avec les 8 skills confirmés et l’interrogation de la base Notion alimentée par Job Hunter.
+- Section Compétences déplacée entre les fiches projets et l’expérience ; disposition des cartes vérifiée avec une fiche principale puis deux rangées de deux projets.
 - Section Réalisations plus visible, avec le texte d’introduction placé sous le titre et la mention explicite des projets personnels.
 - Mise en avant du projet Job Hunter avec titre sur deux lignes, chiffres clés et points de lecture rapide.
 - Logo Monoprix fourni affiché dans le bandeau Expériences ; Michelin et Ingérop sont présentés en texte brut.
